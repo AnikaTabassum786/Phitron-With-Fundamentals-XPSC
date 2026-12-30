@@ -25,12 +25,12 @@ int main()
 
     // sort(a, a + n);
 
-    for (int i = 0; i < n; i++) //Outer loop: O(N)
+    for (int i = 0; i < n; i++)    //Outer loop: O(N)
     {
-        while(a[i] != a[n-1]){  //Inner loop: O(log M)
+        while(a[i] != a[n-1]){     //Inner loop: O(log M)
           a[n-1]=floor(a[n-1]/2);
           count++; 
-          sort(a, a + n);//NlogN
+          sort(a, a + n);          //NlogN
         }
     }
     cout<< count << endl;

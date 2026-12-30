@@ -1,3 +1,5 @@
+// https://www.codechef.com/problems/STRSEAT
+
 #include <bits/stdc++.h>
 using namespace std;
 
