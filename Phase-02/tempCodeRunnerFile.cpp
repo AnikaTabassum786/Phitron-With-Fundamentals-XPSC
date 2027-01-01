@@ -1,5 +1,27 @@
-Rafi wants to go outside and play football with his friends. But before that, he must finish his math homework.
+#include <bits/stdc++.h>
+using namespace std;
 
-// His teacher gave him two numbers,A and B to check if it is coprime or not. Rafi is weak at number theory, so he asks for your help.
+int main()
+{
+    long long int a, b;
+    cin >> a >> b;
 
-// Two numbers are called coprime if their only common divisor is 1. In simple words, they do not share any divisor other than 1. (GCD = 1)
+    long long gcd=0;
+
+    for (long long int i = 1; i <= a; i++)
+    {
+        if ((a % i == 0) && (b%i == 0))
+        {
+            
+            gcd = max(gcd,i);
+        }
+    }
+
+    int lcm;
+ 
+    lcm=(a*b)/2;
+
+    cout << lcm;
+
+    return 0;
+}
