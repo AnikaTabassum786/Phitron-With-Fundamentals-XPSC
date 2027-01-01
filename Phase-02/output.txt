@@ -1,1 +1,11 @@
-0
+NO
+YES
+YES
+NO
+YES
+NO
+YES
+NO
+NO
+NO
+NO
