@@ -1,1 +1,1 @@
-cout << car << endl;
+person
